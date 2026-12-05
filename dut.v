@@ -13,7 +13,7 @@ module axi_handshake_reg (
     input  wire        m_ready          
 );
     // Internal Registers      
-    reg [31:0] data_reg;
+    reg [31:0] data_reg;   
     reg        valid_reg;        
 
     // Ready Signal Logic
